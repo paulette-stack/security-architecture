@@ -1,0 +1,2 @@
+.env * .csv 
+*key* .txt config.py _pycache_/ node_mosdules/ *.pyc
