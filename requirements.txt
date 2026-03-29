@@ -47,7 +47,7 @@ python-dateutil==2.6.0
 python-dotenv==0.7.1
 
 # HTTP Client
-httplib2==0.10.3
+httplib2==0.19.0
 
 # JSON Web Tokens
 authlib==0.10
